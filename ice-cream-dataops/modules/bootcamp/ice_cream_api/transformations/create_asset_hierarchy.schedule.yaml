@@ -1,0 +1,9 @@
+# externalId: tr-create_asset_hierarchy
+# interval: "*/15 * * * *"
+
+
+
+externalId: create_asset_hierarchy
+interval: "6 0 * * *" 
+
+
